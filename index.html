@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroGuard AI</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.3);
+    position: fixed;
+    width: 100%;
+}
+
+nav h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 50px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+    color: #cbd5f5;
+}
+
+.btn {
+    background: #38bdf8;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.hero img {
+    width: 350px;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-20px);}
+}
+
+/* SECTION */
+section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    width: 250px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* PRICING */
+.price {
+    font-size: 28px;
+    margin: 20px 0;
+    color: #38bdf8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>NeuroGuard AI</h1>
+    <div>
+        <a href="#">Sản phẩm</a>
+        <a href="#">Công nghệ</a>
+        <a href="#">Liên hệ</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h2>Bảo vệ bạn khỏi đột quỵ trong 10 giây</h2>
+        <p>Đồng hồ AI phát hiện đột quỵ và tự động gọi cấp cứu, giúp cứu sống trong "giờ vàng".</p>
+        <button class="btn">Mua ngay</button>
+    </div>
+    <img src="https://via.placeholder.com/350" alt="watch">
+</div>
+
+<!-- FEATURES -->
+<section>
+    <h2 class="section-title">Tính năng nổi bật</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Phát hiện đột quỵ</h3>
+            <p>AI phân tích nhịp tim và hành vi</p>
+        </div>
+        <div class="card">
+            <h3>Gọi 115 tự động</h3>
+            <p>Gửi vị trí GPS trong 10 giây</p>
+        </div>
+        <div class="card">
+            <h3>Hồ sơ y tế</h3>
+            <p>Lưu trữ dữ liệu sức khỏe</p>
+        </div>
+    </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section>
+    <h2 class="section-title">Công nghệ AI</h2>
+    <p>Deep Learning giúp giảm 80% báo động giả và phân biệt say xỉn với đột quỵ.</p>
+</section>
+
+<!-- PRICING -->
+<section>
+    <h2 class="section-title">Giá sản phẩm</h2>
+    <p class="price">3.500.000 VNĐ</p>
+    <p>Gói AI Premium: 150.000 VNĐ/tháng</p>
+    <button class="btn">Đặt mua</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 NeuroGuard AI - Bảo vệ sức khỏe gia đình bạn</p>
+</footer>
+
+</body>
+</html>
